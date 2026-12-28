@@ -1,0 +1,1 @@
+let{readdirSync:d,readFileSync:r,writeFileSync:w}=require("fs"),{MAKEFUN_INPUT_DIR:i="/input",MAKEFUN_OUTPUT_DIR:o="/output"}=process.env,f=d(i)[0],b=r(i+"/"+f);for(let j=0;j<b.length;j++)if((b[j]|32)>96&&(b[j]|32)<123)b[j]^=32;w(o+"/"+f.replace(".in",".out"),b)
